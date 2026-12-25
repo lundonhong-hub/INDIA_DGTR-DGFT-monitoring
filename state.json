@@ -360,8 +360,10 @@
   ],
   "empty_streak": {
     "DGTR": 0,
-    "DGFT": 0
+    "DGFT": 1
   },
-  "alert_state": {},
-  "last_run": "2026-12-25T04:11:23.566173"
+  "alert_state": {
+    "DGFT": "DGFT|count=0|threshold=5|url=https://www.dgft.gov.in/CP/?opt=notification"
+  },
+  "last_run": "2026-12-25T16:04:25.126717"
 }
