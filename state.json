@@ -91,6 +91,7 @@
     "DGTR:initiation-anti-dumping-investigation-concerning-imports-thermal-paper-or",
     "DGTR:initiation-notification-anti-dumping-investigation-concerning-imports",
     "DGTR:jute-product-originating-or-exported-bangladesh-and-nepal",
+    "DGTR:opal-glassware-originating-or-exported-china-pr-and-uae",
     "DGTR:suo-moto-anti-dumping-investigation-concerning-imports-aluminium-extrusion"
   ],
   "DGFT": [
@@ -296,6 +297,7 @@
     "DGFT:official:55/2023:2023-24:03/01/2024",
     "DGFT:official:55/2024-25:2024-25:29/01/2025",
     "DGFT:official:55/2025-26:2025-26:16/01/2026",
+    "DGFT:official:55/2026-27:2026-27:31/12/2026",
     "DGFT:official:56/2023:2023-24:01/01/2024",
     "DGFT:official:56/2024-25:2024-25:04/02/2025",
     "DGFT:official:56/2025-26:2026:29/01/2026",
@@ -364,5 +366,5 @@
     "DGFT": 0
   },
   "alert_state": {},
-  "last_run": "2026-12-31T04:41:16.083628"
+  "last_run": "2026-12-31T16:52:02.480466"
 }
